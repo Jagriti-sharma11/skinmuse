@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkinMuse - Reviews</title>
+  <link rel="stylesheet" href="review.css" />
+  
+</head>
+<body>
+
+  <!-- Reviews Section -->
+  <section class="reviews" id="reviews">
+    <h2>What Our Customers Say</h2>
+    <div class="review-container">
+      <div class="review-card">
+        <p>“SkinMuse transformed my skincare routine! Highly recommended.”</p>
+        <h4>- Aisha Verma</h4>
+      </div>
+      <div class="review-card">
+        <p>“I’ve seen real results after just a few weeks. My skin feels amazing!”</p>
+        <h4>- Rohan Kapoor</h4>
+      </div>
+      <div class="review-card">
+        <p>“Finally, a brand that understands sensitive skin.”</p>
+        <h4>- Meera Singh</h4>
+      </div>
+    </div>
+  </section>
+   <section class="active-user-count">
+  <h2><span class="dot"></span> <span id="userCount">132</span> Active Users Right Now</h2>
+</section>
+  <script>
+  const userCountEl = document.getElementById("userCount");
+
+  function updateCount() {
+    const randomUsers = Math.floor(120 + Math.random() * 20); // 120-140
+    userCountEl.textContent = randomUsers;
+  }
+
+  setInterval(updateCount, 3000); // Update every 3 seconds
+</script>
+
+</body>
+</html>
